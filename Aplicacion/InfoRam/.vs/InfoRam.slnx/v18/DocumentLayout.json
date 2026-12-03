@@ -1,9 +1,25 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Oscar\\Repositoriosgit\\inforam\\Aplicacion\\InfoRam\\",
+  "WorkspaceRootPath": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|c:\\oscar\\repositoriosgit\\inforam\\aplicacion\\inforam\\inforam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|c:\\oscar\\repositorios\\inforam\\aplicacion\\inforam\\inforam\\formeditorchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|solutionrelative:inforam\\formeditorchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|c:\\oscar\\repositorios\\inforam\\aplicacion\\inforam\\inforam\\formeditorchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|solutionrelative:inforam\\formeditorchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|c:\\oscar\\repositorios\\inforam\\aplicacion\\inforam\\inforam\\editorchip\\cchip3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|solutionrelative:inforam\\editorchip\\cchip3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|c:\\oscar\\repositorios\\inforam\\aplicacion\\inforam\\inforam\\editorchip\\cchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|solutionrelative:inforam\\editorchip\\cchip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|c:\\oscar\\repositorios\\inforam\\aplicacion\\inforam\\inforam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{804533CA-0347-6A43-7630-8AE9CF7748D3}|InfoRam\\InfoRam.csproj|solutionrelative:inforam\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -19,10 +35,61 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FormEditorChip.cs",
+              "DocumentMoniker": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\FormEditorChip.cs",
+              "RelativeDocumentMoniker": "InfoRam\\FormEditorChip.cs",
+              "ToolTip": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\FormEditorChip.cs",
+              "RelativeToolTip": "InfoRam\\FormEditorChip.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAlwO0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:12:31.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormEditorChip.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\FormEditorChip.cs",
+              "RelativeDocumentMoniker": "InfoRam\\FormEditorChip.cs",
+              "ToolTip": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\FormEditorChip.cs [Dise\u00F1o]",
+              "RelativeToolTip": "InfoRam\\FormEditorChip.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:12:25.178Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CChip3.cs",
+              "DocumentMoniker": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\EditorChip\\CChip3.cs",
+              "RelativeDocumentMoniker": "InfoRam\\EditorChip\\CChip3.cs",
+              "ToolTip": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\EditorChip\\CChip3.cs",
+              "RelativeToolTip": "InfoRam\\EditorChip\\CChip3.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:12:12.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CChip.cs",
+              "DocumentMoniker": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\EditorChip\\CChip.cs",
+              "RelativeDocumentMoniker": "InfoRam\\EditorChip\\CChip.cs",
+              "ToolTip": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\EditorChip\\CChip.cs",
+              "RelativeToolTip": "InfoRam\\EditorChip\\CChip.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:11:51.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Oscar\\Repositoriosgit\\inforam\\Aplicacion\\InfoRam\\InfoRam\\Form1.cs",
+              "DocumentMoniker": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\Form1.cs",
               "RelativeDocumentMoniker": "InfoRam\\Form1.cs",
-              "ToolTip": "C:\\Oscar\\Repositoriosgit\\inforam\\Aplicacion\\InfoRam\\InfoRam\\Form1.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Oscar\\Repositorios\\inforam\\Aplicacion\\InfoRam\\InfoRam\\Form1.cs [Dise\u00F1o]",
               "RelativeToolTip": "InfoRam\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-15T01:55:23.232Z",
